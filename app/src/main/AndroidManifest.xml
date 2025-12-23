@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.ekzamenator">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Экзаменатор"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Главная активность с LAUNCHER intent-filter -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Остальные активности (без intent-filter) -->
+        <activity
+            android:name=".StudentMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TeacherMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".TestActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".StatisticsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ManageTopicsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".AddQuestionActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
